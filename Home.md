@@ -20,7 +20,10 @@
 8. idea
 
 ## 3.运行效果
-依次启动eureka-server,config-server,再启动application-a,application-b,application-c.
+1. 依次启动eureka-server,config-server,再启动application-a,application-b,application-c.
+2. 访问对应三个服务获取配置情况,依次post请求:http://127.0.0.1:8081/testa/test/getValue, http://127.0.0.1:8081/testb/test/getValue,http://127.0.0.1:8081/testc/test/getValue
+3. 修改对应的git配置文件中的配置,刷新指定服务A,请求url: http://localhost:8889/actuator/bus/refresh?destination=application-a, 然后请求步骤2中的三个url,对比前后配置变化情况,只有服务A的配置被刷新了;
+4. 再次修改对应的git配置文件中的配置,刷新全部服务配置,请求url: http://localhost:8889/actuator/bus/refresh, 然后请求步骤2中的三个url,对比前后配置变化情况,只有服务A与服务B的配置被刷新了;
 
 ### 启动截图1:
 ![启动截图1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15101578801539_.pic_hd.jpg)
