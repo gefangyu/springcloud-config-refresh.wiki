@@ -70,6 +70,8 @@
 ### 下载加密相关的jar 
    * JCE加密(JDK1.8版本) [下载地址](https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html)
 *    该jar主要用于对敏感信息加密与加密,让config-server自行处理.
+### git仓库
+* 自行安装搭建,或使用github,或使用码云等服务都可以
 
 ## 5.各个模块说明
 ### 父pom.xml
