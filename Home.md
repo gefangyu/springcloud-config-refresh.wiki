@@ -96,7 +96,7 @@
 * 处理中文乱码问题,在resources文件添加META-INF文件夹,新增文件spring.factories,配置指定的文件加载器org.springframework.boot.env.PropertySourceLoader=com.gefangyu.util.MyPropertySourceLoader
 * 敏感文件加密的前提需要提前下载**对应版本**的JCE加密jar,解压之后将local_policy.jar与US_export_policy.jar放到jdk安装目录下的jre下lib下的security目录即可.
 * 配置说明username=张三,加密之后的配置是username={cipher}7d00e15439f8c96f7c908a43545d8c061a61a2bff76d68354869db5a77ebcd02,其中'{cipher}'前缀是告诉config-server这个是一个加密之后的配置,需要进行解密.后面一长串的数字就是加密之后的密文
-* 如果不想鉴权访问刷新,加解密鉴权等,在application.properties中添加management.security.enabled=false即可关闭
+* 如果不想鉴权访问刷新,加解密鉴权等,在application.properties中添加security.basic.enabled=false即可关闭
 * 更多详情见代码与配置文件注释.
 
 ### application-a(开启自动刷新功能)
