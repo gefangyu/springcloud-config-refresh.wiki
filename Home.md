@@ -7,13 +7,15 @@
 4. application-b:服务B
 5. application-c:服务C
 
-## 2.依赖环境
+## 2.依赖环境/工具
 1. rabbitmq服务
 2. git仓库
 3. 加密jar包(JCE加密) [下载地址](https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html)
 4. jdk1.8
 5. springboot 1.5.14
 6. springcloud Camden.SR7
+7. postman
+8. idea
 
 ## 3.运行效果
 
