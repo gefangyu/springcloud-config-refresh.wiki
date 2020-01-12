@@ -63,15 +63,70 @@
 
 ## 4.运行前准备工作
 ### 安装rabbitmq
-  安装方式docker,windows,macOS,Linux等都可以,请自行百度,google安装
-  安装完成后需在config-server与各个使用配置中心的application.properties添加rabbitmq配置信息.
-  #RabbitMq
-  `spring.rabbitmq.host=10.211.55.7`
-  `spring.rabbitmq.port=5672`
-  `spring.rabbitmq.username=admin`
-  `spring.rabbitmq.password=admin`
-  
+  * 安装方式docker,windows,macOS,Linux等都可以,请自行百度,google安装
+### 下载安装postman
+  * 下载<a href="https://www.getpostman.com/">链接</a>
+*   该工具主要用于发送http请求查看相关结果
+### 下载加密相关的jar 
+   * JCE加密 [下载地址](https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html)
+*    该jar主要用于对敏感信息加密与加密,让config-server自行处理.
+
+## 5.各个模块说明
+### 父pom.xml
+* 统一配置springboot版本依赖
+* 统一配置springcloud版本依赖
+* 聚合各个子模块
+代码如下:
+`<?xml version="1.0" encoding="UTF-8"?>`
+`<project xmlns="http://maven.apache.org/POM/4.0.0"`
+         `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+         `xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">`
+    `<modelVersion>4.0.0</modelVersion>`
+
+    `<groupId>com.gefangyu</groupId>`
+    `<artifactId>springcloud-config-demo</artifactId>`
+    `<version>1.0-SNAPSHOT</version>`
+    `<packaging>pom</packaging>`
+
+    `<!-- Spring Boot 父依赖 -->`
+    `<parent>`
+        `<groupId>org.springframework.boot</groupId>`
+        `<artifactId>spring-boot-starter-parent</artifactId>`
+        `<version>1.5.14.RELEASE</version>`
+        `<relativePath />`
+    `</parent>`
+
+    `<properties>`
+        `<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>`
+        `<java.version>1.8</java.version>`
+        `<spring.cloud.version>Camden.SR7</spring.cloud.version>`
+        `<spring.boot.version>1.5.14.RELEASE</spring.boot.version>`
+    `</properties>`
+
+    `<dependencyManagement>`
+        `<dependencies>`
+            `<dependency>`
+                `<groupId>org.springframework.cloud</groupId>`
+                `<artifactId>spring-cloud-dependencies</artifactId>`
+                `<version>Edgware.SR3</version>`
+                `<type>pom</type>`
+                `<scope>import</scope>`
+            `</dependency>`
+        `</dependencies>`
+    `</dependencyManagement>`
+
+    `<!-- 聚合子模块 -->`
+    `<modules>`
+        `<module>eureka-server</module>`
+        `<module>config-server</module>`
+        `<module>application-a</module>`
+        `<module>application-b</module>`
+        `<module>application-c</module>`
+    `</modules>`
+`</project>`
 
 
 
-## 5.参考文档
+## 6.注意事项
+
+## 7.参考文档
