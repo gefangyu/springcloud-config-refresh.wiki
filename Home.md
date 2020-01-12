@@ -18,7 +18,7 @@
 8. idea
 
 ## 3.运行效果
-
+![1212](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15041578758818_.pic_hd.jpg)
 ## 4.未实现
 
 ## 5.参考文档
