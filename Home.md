@@ -19,7 +19,12 @@
 8. idea
 
 ## 3.运行效果
-![1212](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15041578758818_.pic_hd.jpg)
+依次启动eureka-server,config-server,再启动application-a,application-b,application-c
+启动截图1:
+![启动截图1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15101578801539_.pic_hd.jpg)
+启动截图2:
+![启动截图2](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15111578801566_.pic_hd.jpg)
+
 ## 4.未实现
 
 ## 5.参考文档
