@@ -68,7 +68,7 @@
   * 下载<a href="https://www.getpostman.com/">链接</a>
 *   该工具主要用于发送http请求查看相关结果
 ### 下载加密相关的jar 
-   * JCE加密 [下载地址](https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html)
+   * JCE加密(JDK1.8版本) [下载地址](https://www.oracle.com/technetwork/java/javase/downloads/jce-all-download-5170447.html)
 *    该jar主要用于对敏感信息加密与加密,让config-server自行处理.
 
 ## 5.各个模块说明
@@ -85,6 +85,15 @@
 * 代码见eureka-server模块
 
 ### config-server
+* 添加依赖spring-cloud-config-server表示配置中心服务
+* 添加依赖spring-cloud-starter-eureka表示往注册中心注册
+* 添加依赖spring-cloud-starter-bus-amqp是因为springcloud-bus实现配置自动更新依赖rabbitmq的
+* 添加依赖spring-boot-starter-security是为了鉴权,保证服务管理访问的安全性
+* bootstrap.yml添加加密因子,而不是在application.yml中,是因为bootstrap.yml先于application.yml加载
+* application.properties添加git仓库配置,rabbitmq配置,管理配置等,详情说明见代码配置文件
+* 处理中文乱码问题,在resources文件添加META-INF文件夹,新增文件spring.factories,配置指定的文件加载器org.springframework.boot.env.PropertySourceLoader=com.gefangyu.util.MyPropertySourceLoader
+* 敏感文件加密的前提需要提前下载对应版本的JCE加密jar,解压之后将local_policy.jar与US_export_policy.jar放到jre先lib下的security目录即可
+
 
 ### application-a(开启自动刷新功能)
 * application.properties中配置security.basic.enabled=false,即关闭鉴权
