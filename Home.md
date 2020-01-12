@@ -6,6 +6,7 @@
 3. application-a:服务A
 4. application-b:服务B
 5. application-c:服务C
+![项目结构截图](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15071578760191_.pic.jpg)
 
 ## 2.依赖环境/工具
 1. rabbitmq服务
