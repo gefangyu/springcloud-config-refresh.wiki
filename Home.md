@@ -46,6 +46,18 @@
 ### 获取配置截图3:
 ![获取配置附件3](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15131578801674_.pic_hd.jpg)
 
+### 配置加密截图:
+![配置加密附件](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15051578758983_.pic.jpg)
+
+### 配置解密截图:
+![配置加密附件](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15141578801786_.pic.jpg)
+
+### 刷新指定服务配置截图:
+![刷新指定服务配置附件](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15041578758818_.pic_hd.jpg)
+
+### 刷新所有服务配置截图:
+![刷新所有服务配置附件](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15171578810715_.pic_hd.jpg)
+
 ## 4.未实现
 
 ## 5.参考文档
