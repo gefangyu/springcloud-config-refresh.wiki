@@ -61,6 +61,17 @@
 ### 刷新所有服务配置截图:
 ![刷新所有服务配置附件](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15171578810715_.pic_hd.jpg)
 
-## 4.未实现
+## 4.运行前准备工作
+### 安装rabbitmq
+  安装方式docker,windows,macOS,Linux等都可以,请自行百度,google安装
+  安装完成后需在config-server与各个使用配置中心的application.properties添加rabbitmq配置信息.
+  #RabbitMq
+  `spring.rabbitmq.host=10.211.55.7`
+  `spring.rabbitmq.port=5672`
+  `spring.rabbitmq.username=admin`
+  `spring.rabbitmq.password=admin`
+  
+
+
 
 ## 5.参考文档
