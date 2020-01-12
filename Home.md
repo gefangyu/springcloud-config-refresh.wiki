@@ -116,9 +116,9 @@
 * spring.cloud.config.profile=mysql 表示只加载一个文件
 
 ## 6.注意事项
-加载多个配置文件,多个配置文件存在相同的key,加载之后后面的会覆盖前面的,例如:两个配置文件都有password这个属性
-对于配置文件加载之后初始化线程池这个有待进一步探究,即自动刷新只针对简单实用属性,对涉及到线程池类似的需要特殊处理TODO
+* 加载多个配置文件,多个配置文件存在相同的key,加载之后后面的会覆盖前面的,例如:两个配置文件都有password这个属性
+* 对于配置文件加载之后初始化线程池这个有待进一步探究,即自动刷新只针对简单实用属性,对涉及到线程池类似的需要特殊处理TODO
 
 ## 7.参考文档
 * 配置自动刷新详解<a href="https://blog.csdn.net/wtdm_160604/article/details/83720391">参考文档一</a>
-* 配置中文乱码处理<a href="https://blog.csdn.net/sinat_38843093/article/details/79960777">参考文档一</a>
+* 配置中文乱码处理<a href="https://blog.csdn.net/sinat_38843093/article/details/79960777">参考文档二</a>
