@@ -6,6 +6,7 @@
 3. application-a:服务A
 4. application-b:服务B
 5. application-c:服务C
+
 ![项目结构截图](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15071578760191_.pic.jpg)
 
 ## 2.依赖环境/工具
@@ -19,11 +20,19 @@
 8. idea
 
 ## 3.运行效果
-依次启动eureka-server,config-server,再启动application-a,application-b,application-c
-启动截图1:
+依次启动eureka-server,config-server,再启动application-a,application-b,application-c.
+
+### 启动截图1:
 ![启动截图1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15101578801539_.pic_hd.jpg)
-启动截图2:
+
+### 启动截图2:
 ![启动截图2](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15111578801566_.pic_hd.jpg)
+
+### 配置截图3:
+![配置附件1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15151578809782_.pic.jpg)
+
+### 配置截图4:
+![配置附件4](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15161578809804_.pic.jpg)
 
 ## 4.未实现
 
