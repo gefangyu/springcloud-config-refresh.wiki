@@ -92,8 +92,10 @@
 * bootstrap.yml添加加密因子,而不是在application.yml中,是因为bootstrap.yml先于application.yml加载
 * application.properties添加git仓库配置,rabbitmq配置,管理配置等,详情说明见代码配置文件
 * 处理中文乱码问题,在resources文件添加META-INF文件夹,新增文件spring.factories,配置指定的文件加载器org.springframework.boot.env.PropertySourceLoader=com.gefangyu.util.MyPropertySourceLoader
-* 敏感文件加密的前提需要提前下载对应版本的JCE加密jar,解压之后将local_policy.jar与US_export_policy.jar放到jre先lib下的security目录即可
-
+* 敏感文件加密的前提需要提前下载**对应版本**的JCE加密jar,解压之后将local_policy.jar与US_export_policy.jar放到jdk安装目录下的jre下lib下的security目录即可.
+* 配置说明username=张三,加密之后的配置是username={cipher}7d00e15439f8c96f7c908a43545d8c061a61a2bff76d68354869db5a77ebcd02,其中'{cipher}'前缀是告诉config-server这个是一个加密之后的配置,需要进行解密.后面一长串的数字就是加密之后的密文
+* 如果不想访问刷新,加解密鉴权等,在application.properties中添加security.basic.enabled=false即可关闭
+* 更多详情见代码与配置文件注释.
 
 ### application-a(开启自动刷新功能)
 * application.properties中配置security.basic.enabled=false,即关闭鉴权
@@ -114,5 +116,9 @@
 * spring.cloud.config.profile=mysql 表示只加载一个文件
 
 ## 6.注意事项
+加载多个配置文件,多个配置文件存在相同的key,加载之后后面的会覆盖前面的,例如:两个配置文件都有password这个属性
+对于配置文件加载之后初始化线程池这个有待进一步探究,即自动刷新只针对简单实用属性,对涉及到线程池类似的需要特殊处理TODO
 
 ## 7.参考文档
+* 配置自动刷新详解<a href="https://blog.csdn.net/wtdm_160604/article/details/83720391">参考文档一</a>
+* 配置中文乱码处理<a href="https://blog.csdn.net/sinat_38843093/article/details/79960777">参考文档一</a>
