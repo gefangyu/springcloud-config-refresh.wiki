@@ -28,11 +28,23 @@
 ### 启动截图2:
 ![启动截图2](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15111578801566_.pic_hd.jpg)
 
-### 配置截图3:
-![配置附件1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15151578809782_.pic.jpg)
+### 配置截图1:
+![配置附件1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15091578801281_.pic_hd.jpg)
 
-### 配置截图4:
+### 配置截图2:
+![配置附件2](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15151578809782_.pic.jpg)
+
+### 配置截图3:
 ![配置附件4](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15161578809804_.pic.jpg)
+
+### 获取配置截图1:
+![获取配置附件1](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15061578759026_.pic_hd.jpg)
+
+### 获取配置截图2:
+![获取配置附件2](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15121578801642_.pic_hd.jpg)
+
+### 获取配置截图3:
+![获取配置附件3](https://github.com/gefangyu/springcloud-config-refresh/blob/master/springcloud-config-demo/resources/images/15131578801674_.pic_hd.jpg)
 
 ## 4.未实现
 
