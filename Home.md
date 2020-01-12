@@ -76,56 +76,33 @@
 * 统一配置springboot版本依赖
 * 统一配置springcloud版本依赖
 * 聚合各个子模块
-代码如下:
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<project xmlns="http://maven.apache.org/POM/4.0.0"`
-         `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-         `xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">`
-    `<modelVersion>4.0.0</modelVersion>`
+* 代码请见pom文件
 
-    `<groupId>com.gefangyu</groupId>`
-    `<artifactId>springcloud-config-demo</artifactId>`
-    `<version>1.0-SNAPSHOT</version>`
-    `<packaging>pom</packaging>`
+### eureka-server
+* pom文件配置parent依赖
+* pom只配置spring-cloud-starter-eureka-server依赖
+* application.properties简单配置
+* 代码见eureka-server模块
 
-    `<!-- Spring Boot 父依赖 -->`
-    `<parent>`
-        `<groupId>org.springframework.boot</groupId>`
-        `<artifactId>spring-boot-starter-parent</artifactId>`
-        `<version>1.5.14.RELEASE</version>`
-        `<relativePath />`
-    `</parent>`
+### config-server
 
-    `<properties>`
-        `<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>`
-        `<java.version>1.8</java.version>`
-        `<spring.cloud.version>Camden.SR7</spring.cloud.version>`
-        `<spring.boot.version>1.5.14.RELEASE</spring.boot.version>`
-    `</properties>`
+### application-a(开启自动刷新功能)
+* application.properties中配置security.basic.enabled=false,即关闭鉴权
+* application.properties添加rabbitmq配置,修改刷新是基于消息队列进行通知的
+* 默认添加依赖spring-cloud-starter-config,spring-cloud-starter-eureka
+* 依赖需要添加spring-boot-starter-actuator,spring-cloud-starter-bus-amqp
+* spring.cloud.config.profile=mysql,kafka 表示加载多个文件
 
-    `<dependencyManagement>`
-        `<dependencies>`
-            `<dependency>`
-                `<groupId>org.springframework.cloud</groupId>`
-                `<artifactId>spring-cloud-dependencies</artifactId>`
-                `<version>Edgware.SR3</version>`
-                `<type>pom</type>`
-                `<scope>import</scope>`
-            `</dependency>`
-        `</dependencies>`
-    `</dependencyManagement>`
+### application-b(开启自动刷新功能)
+* application.properties中配置security.basic.enabled=false,即关闭鉴权
+* application.properties添加rabbitmq配置,修改刷新是基于消息队列进行通知的
+* 默认添加依赖spring-cloud-starter-config,spring-cloud-starter-eureka
+* 依赖需要添加spring-boot-starter-actuator,spring-cloud-starter-bus-amqp
+* spring.cloud.config.profile=mysql 表示只加载一个文件
 
-    `<!-- 聚合子模块 -->`
-    `<modules>`
-        `<module>eureka-server</module>`
-        `<module>config-server</module>`
-        `<module>application-a</module>`
-        `<module>application-b</module>`
-        `<module>application-c</module>`
-    `</modules>`
-`</project>`
-
-
+### application-c(不开启自动刷新功能)
+* 默认添加依赖spring-cloud-starter-config,spring-cloud-starter-eureka
+* spring.cloud.config.profile=mysql 表示只加载一个文件
 
 ## 6.注意事项
 
